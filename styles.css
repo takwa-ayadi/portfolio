@@ -1,0 +1,46 @@
+#h1{
+    color: aliceblue;
+}
+#h4{
+    color: rgb(224, 159, 151);
+}
+body{
+    background-color:#2a304c;
+}
+#s2{
+    background-color:rgb(163, 172, 213);
+    margin-left:0px;
+}
+#title3{
+     color:#2a304c;
+    
+}
+#hr1{
+    background-color:#2a304c;margin:20px;height:2px;
+
+}
+#div{
+       /* La largeur est calculée pour 3 éléments par ligne, en laissant de l'espace pour le gap */
+    width: calc(33.333% - 14px); 
+    /* Ajout de box-sizing pour que la largeur inclue le padding et la bordure */
+    box-sizing: border-box;
+    text-align: center;}
+#div img{
+     max-width: 100%;
+    height: auto;
+}
+#li{
+    color:rgb(163, 172, 213);
+}
+#a{
+    color:rgb(163, 172, 213);
+}
+#p{
+    color:rgb(163, 172, 213);
+}
+#title2{
+color:rgb(163, 172, 213);
+}
+#p2{
+    color: aliceblue;
+}
